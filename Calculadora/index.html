@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Arrow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Calculadora Arrow</h1>
+            
+            <div class="form-group">
+                <label>Número:</label>
+                <input type="number" id="numero" placeholder="Digite um número" step="any">
+            </div>
+
+            <div class="form-group">
+                <label>Operação:</label>
+                <select id="operacao">
+                    <option value="quadrado">Quadrado (n²)</option>
+                    <option value="cubo">Cubo (n³)</option>
+                    <option value="raiz">Raiz Quadrada (√n)</option>
+                </select>
+            </div>
+
+            <button id="calcular" class="btn">Calcular</button>
+
+            <div id="resultado" class="resultado"></div>
+
+            <div class="historico">
+                <h3>Histórico:</h3>
+                <ul id="lista-historico"></ul>
+                <button id="limpar" class="btn-limpar">Limpar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
